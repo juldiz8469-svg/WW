@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жүлделі сертификаттар портфолиосы</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .certificates-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* Әр қатарда 3 грамота */
+            gap: 25px;
+            margin: 0 auto;
+            max-width: 1400px;
+        }
+        
+        .certificate {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .certificate:hover {
+            transform: translateY(-5px);
+        }
+        
+        .certificate-img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            border-bottom: 1px solid #eee;
+            background: white;
+            padding: 10px;
+        }
+        
+        .certificate-info {
+            padding: 15px;
+        }
+        
+        .certificate-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #2e7d32;
+        }
+        
+        .certificate-date {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .certificate-desc {
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 1100px) {
+            .certificates-container {
+                grid-template-columns: repeat(2, 1fr); /* Кішкене экрандарда 2 қатар */
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .certificates-container {
+                grid-template-columns: 1fr; /* Мобильді құрылғыларда 1 қатар */
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Жүлделі орындар, жетістіктер</h1>
+        <p>Қайназарова Жұлдыз Есімханқызының кәсіби жетістіктері</p>
+    </div>
+    
+    <div class="certificates-container">
+        <!-- 1-10: Сіздің бар грамоталарыңыз -->
+        <div class="certificate">
+            <img src="5429617189847169919.jpg" alt="Педагогикалық идеялар панорамасы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">3-дәрежелі диплом</div>
+                <div class="certificate-date">01.10.2025</div>
+                <div class="certificate-desc">Педагогикалық идеялар панорамасы</div>
+            </div>
+        </div>
+        
+         <div class="certificate">
+            <img src="шығарм.jpg" alt="Қайдар сертификаты" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">"Шығармашыл ұстаз" номинациясы</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">"Қазақ тілінің үздік оқытушысы қалалық байқауы"</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="Хакатон.png" alt="Хакатон дипломы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">II дәрежелі диплом</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">«Қаhар» романы бойынша шығармашылық хакатон</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="ҮздікҚМЖ.png" alt="Үздік ҚМЖ дипломы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Үздік сабақ жоспары</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Қалалық байқау жеңімпазы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="Бабалар қала.png" alt="Бабалар аманаты қалалық" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">«Бабалар аманаты» байқауы</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">Қалалық кезең жүлдегері</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="Бабалар аудан.png" alt="Бабалар аманаты аудандық" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">«Бабалар аманаты» аудандық</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">III орын, Махмұд Қашқари туралы</div>
+            </div>
+        </div>
+        
+       <div class="certificate">
+            <img src="сатыл.jpg" alt="Ұлттық олимпиада" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">қазы </div>
+                <div class="certificate-date">2026 жыл</div>
+                <div class="certificate-desc">Сатылай кешенді оқыту технологиясы</div>
+            </div>
+        </div>
+
+        <div class="certificate">
+            <img src="1Цифрлық педагог.jpg" alt="Цифрлық педагог сертификаты" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Цифрлық педагог</div>
+                <div class="certificate-date">28.05.2025</div>
+                <div class="certificate-desc">Ең белсенді қатысушы номинациясы</div>
+            </div>
+        </div>
+       
+        <div class="certificate">
+            <img src="оқыр.jpg" alt="Инновациялық жоба" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">I орын</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Республикалық "Үздік оқырман" байқауы</div>
+            </div>
+        </div>
+        <div class="certificate">
+            <img src="123.jpg" alt="Методикалық құрал" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Үздік педагог-2025</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">мектеп</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="1Үздік оқырман.jpg" alt="Үздік оқырман дипломы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Үздік оқырман</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Республикалық мұғалімдер байқауы</div>
+            </div>
+        </div>
+        
+        
+        
+        <!-- 11-30: Қосымша 20 грамота (мысал ретінде) -->
+        <div class="certificate">
+            <img src="1Педстарт2024.jpg" alt="Педстарт дипломы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">ПЕД START олимпиадасы</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Республикалық қазақ тілі олимпиадасы</div>
+            </div>
+        </div>
+        <div class="certificate">
+            <img src="Жаңашыл.png" alt="БІЛІМ ланд сертификаты" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Жанашыл муғалім - 2023 финалисті</div>
+                <div class="certificate-date">29.05.2023 жыл</div>
+                <div class="certificate-desc">Республикалық байқау финалисі, Bilim Lands ЖШС</div>
+            </div>
+        </div>
+        
+        
+        
+        
+        <div class="certificate">
+            <img src="certificate14.jpg" alt="Ғылыми жоба" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Ғылыми-зерттеу жобасы</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">«Педагогикалық инновациялар» бағыты</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate15.jpg" alt="Халықаралық конференция" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Халықаралық конференция</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">«Заманауи білім беру» тақырыбы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate16.jpg" alt="Педагогикалық шеберлік" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Педагогикалық шеберлік</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Облыстық байқау жеңімпазы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate17.jpg" alt="Дистанциялық оқыту" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Дистанциялық оқыту технологиялары</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">Марқапарлық сертификат</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate18.jpg" alt="Оқулық авторлығы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Оқулық авторлығы</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Қазақ тілі оқулығы үшін</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate19.jpg" alt="Семинар сертификаты" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Республикалық семинар</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">«Заманауи педагогика» тақырыбы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate20.jpg" alt="Білім беру жобасы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Білім беру жобасы</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">«Цифрлық трансформация» бағыты</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate21.jpg" alt="Мұғалімдер клубы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Мұғалімдер клубы</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Қалалық деңгейдегі сертификат</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate22.jpg" alt="Тіл дамыту" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Тіл дамыту жобасы</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">Қазақ тілін насихаттау</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate23.jpg" alt="Ұстаздық шеберлік" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Ұстаздық шеберлік</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Облыстық байқау жеңімпазы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate24.jpg" alt="Цифрлық ресурс" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Цифрлық оқу ресурсы</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Үздік цифрлық құрал үшін</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate25.jpg" alt="Педқорытынды" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Педагогикалық қорытынды</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">Республикалық байқау дипломы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate26.jpg" alt="Инновациялық сабақ" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Инновациялық сабақ</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Қалалық деңгейдегі байқау</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate27.jpg" alt="Оқу процесі" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Оқу процесін жаңарту</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Ұлттық білім беру жобасы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate28.jpg" alt="Тәрбие жұмысы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Тәрбие жұмысы</div>
+                <div class="certificate-date">2024 жыл</div>
+                <div class="certificate-desc">Үздік тәрбиеші номинациясы</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate29.jpg" alt="Кәсіби даму" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Кәсіби даму курсы</div>
+                <div class="certificate-date">2023 жыл</div>
+                <div class="certificate-desc">Педагогикалық шеберлікті арттыру</div>
+            </div>
+        </div>
+        
+        <div class="certificate">
+            <img src="certificate30.jpg" alt="Білім сапасы" class="certificate-img">
+            <div class="certificate-info">
+                <div class="certificate-title">Білім сапасын арттыру</div>
+                <div class="certificate-date">2025 жыл</div>
+                <div class="certificate-desc">Республикалық семинар сертификаты</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        &copy; 2025 | Кайназарова Жұлдыз есімханқызының кәсіби портфолиосы
+    </div>
+</body>
+</html>
